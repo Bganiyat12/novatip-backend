@@ -1,19 +1,22 @@
 {
   "name": "novatip-backend",
   "version": "0.1.0",
-  "description": "Novatip backend — creator profiles, tip indexer, analytics, and notifications",
+  "description": "Novatip backend \u2014 creator profiles, tip indexer, analytics, and notifications",
   "author": "Novatip",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/Novatip/novatip-backend.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Novatip/novatip-backend.git"
+  },
   "bugs": {
     "url": "https://github.com/Novatip/novatip-backend/issues"
   },
   "homepage": "https://github.com/Novatip/novatip-backend#readme",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/app.ts",
-    "build": "tsc --project tsconfig.build.json",
-    "start": "node dist/app.js",
+    "dev": "node init && tsx watch src/app.ts",
+    "build": "node init && tsc --project tsconfig.build.json",
+    "start": "node init && node dist/app.js",
     "lint": "eslint src scripts prisma --ext .ts --max-warnings 382",
     "lint:fix": "eslint src scripts prisma --ext .ts --fix",
     "format": "prettier --write src scripts prisma",
